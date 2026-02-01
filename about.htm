@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="az">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Haqqımızda</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <header class="max-w-[1200px] bg-white m-auto fixed top-0 left-0 right-0">
+      <nav class="my-[10px]">
+        <div class="lg:hidden flex items-center justify-between px-[20px]">
+          <div class="flex items-center">
+            <i id="menuBtn" class="fa-solid fa-bars text-xl mr-3"></i>
+            <a href="index.htm"
+              ><img src="src/img/logo.webp" alt="logo" class="w-[25px]"
+            /></a>
+          </div>
+          <div class="flex items-center justify-center">
+            <div class="py-[15px] px-[10px]">
+              <i class="fa-solid fa-magnifying-glass text-xl"></i>
+            </div>
+            <div class="py-[15px] px-[10px]">
+              <i class="fa-regular fa-message text-xl"></i>
+            </div>
+            <div class="py-[15px] px-[10px]">
+              <i class="fa-regular fa-user text-xl"></i>
+            </div>
+            <div class="py-[15px] px-[10px]">
+              <i class="fa-regular fa-heart text-xl"></i>
+            </div>
+            <div class="py-[15px] px-[10px]">
+              <i class="fa-solid fa-cart-shopping text-xl"></i>
+            </div>
+          </div>
+        </div>
+        <div class="hidden lg:flex items-center justify-between gap-5">
+          <div>
+            <a href="index.htm"
+              ><img src="src/img/logo.webp" alt="" class="w-[100px]"
+            /></a>
+          </div>
+          <div class="flex items-center gap-4 flex-1">
+            <div class="relative inline-block">
+              <div
+                id="katalogBtn"
+                class="flex items-center justify-center rounded-[7px] bg-[#dc0708] text-white p-3 cursor-pointer"
+              >
+                <i class="fa-solid fa-bars text-xl"></i>
+                <span class="px-[5px] text-[18px]">Kataloq</span>
+              </div>
+
+              <div
+                id="katalogMenu"
+                class="hidden absolute left-0 mt-2 w-64 bg-white rounded-lg shadow-lg border z-50"
+              >
+                <a href="about.htm" class="block px-4 py-3 hover:bg-gray-100"
+                  >Haqqimizda</a
+                >
+                <a href="#" class="block px-4 py-3 hover:bg-gray-100"
+                  >Servisler</a
+                >
+                <a href="#" class="block px-4 py-3 hover:bg-gray-100"
+                  >Bloglar</a
+                >
+                <a href="feedback.htm" class="block px-4 py-3 hover:bg-gray-100"
+                  >Fikrini yaz</a
+                >
+              </div>
+            </div>
+
+            <div class="flex-1">
+              <div
+                class="flex items-stretch border-[3px] border-[#dc0708] rounded-lg overflow-hidden"
+              >
+                <input
+                  type="text"
+                  placeholder="Kataloq üzrə axtarış"
+                  class="flex-1 py-[12px] pl-[15px] pr-[15px] outline-none"
+                />
+                <button
+                  class="bg-[#dc0708] px-5 flex items-center justify-center"
+                >
+                  <i
+                    class="fa-solid fa-magnifying-glass text-white text-lg"
+                  ></i>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="flex items-center justify-center">
+            <div class="py-[15px] px-[10px] flex flex-col items-center">
+              <i class="fa-regular fa-user text-xl"></i>
+              <p>Şəxsi kabinet</p>
+            </div>
+            <div class="py-[15px] px-[10px] flex flex-col items-center">
+              <i class="fa-regular fa-heart text-xl"></i>
+              <p>Sevimlilər</p>
+            </div>
+            <div class="py-[15px] px-[10px] flex flex-col items-center">
+              <i class="fa-solid fa-cart-shopping text-xl"></i>
+              <p>Səbət</p>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <div id="overlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+    <div
+      id="drawer"
+      class="fixed top-0 left-0 h-full w-[280px] bg-white z-50 transform -translate-x-full duration-300"
+    >
+      <div class="p-4 border-b flex items-center justify-between">
+        <p class="font-bold text-lg">Menu</p>
+        <button id="closeBtn" class="text-2xl leading-none">&times;</button>
+      </div>
+
+      <div class="p-4 space-y-2">
+        <a href="about.htm" class="block px-3 py-3 rounded hover:bg-gray-100"
+          >Haqqımızda</a
+        >
+        <a href="#" class="block px-3 py-3 rounded hover:bg-gray-100"
+          >Servislər</a
+        >
+        <a href="#" class="block px-3 py-3 rounded hover:bg-gray-100"
+          >Bloglar</a
+        >
+        <a href="feedback.htm" class="block px-3 py-3 rounded hover:bg-gray-100"
+          >Fikir bildir</a
+        >
+      </div>
+    </div>
+    <div
+      id="about"
+      class="pt-[90px] lg:pt-[130px] max-w-[1100px] mx-auto p-5 flex flex-wrap gap-6 justify-center"
+    ></div>
+
+    <script src="src/js/about.js"></script>
+  </body>
+</html>

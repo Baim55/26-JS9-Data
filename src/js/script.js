@@ -228,3 +228,41 @@ for (let i = 0; i < ad.length; i++) {
     </div>
 `;
 }
+
+const btn = document.getElementById("katalogBtn");
+const menu = document.getElementById("katalogMenu");
+
+btn.onclick = (e) => {
+  e.stopPropagation();
+  menu.classList.toggle("hidden");
+};
+
+document.onclick = () => {
+  menu.classList.add("hidden");
+};
+
+const menuBtn = document.getElementById("menuBtn");
+const drawer = document.getElementById("drawer");
+const overlay = document.getElementById("overlay");
+const closeBtn = document.getElementById("closeBtn");
+
+function openDrawer() {
+  overlay.classList.remove("hidden");
+  drawer.classList.remove("-translate-x-full");
+}
+
+function closeDrawer() {
+  overlay.classList.add("hidden");
+  drawer.classList.add("-translate-x-full");
+}
+
+menuBtn?.addEventListener("click", openDrawer);
+closeBtn?.addEventListener("click", closeDrawer);
+overlay?.addEventListener("click", closeDrawer);
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") closeDrawer();
+});
+
+
+

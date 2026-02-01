@@ -18,7 +18,7 @@
       <nav class="my-[10px]">
         <div class="lg:hidden flex items-center justify-between px-[20px]">
           <div class="flex items-center">
-            <i class="fa-solid fa-bars text-xl mr-3"></i>
+            <i id="menuBtn" class="fa-solid fa-bars text-xl mr-3"></i>
             <img src="src/img/logo.webp" alt="logo" class="w-[25px]" />
           </div>
           <div class="flex items-center justify-center">
@@ -42,11 +42,26 @@
         <div class="hidden lg:flex items-center justify-between gap-5">
           <div><img src="src/img/logo.webp" alt="" class="w-[100px]" /></div>
           <div class="flex items-center gap-4 flex-1">
-            <div
-              class="flex items-center justify-center rounded-[7px] bg-[#dc0708] text-white p-3"
-            >
-              <i class="fa-solid fa-bars text-xl"></i>
-              <span class="px-[5px] text-[18px]">Kataloq</span>
+            <div class="relative inline-block">
+              <div
+                id="katalogBtn"
+                class="flex items-center justify-center rounded-[7px] bg-[#dc0708] text-white p-3 cursor-pointer"
+              >
+                <i class="fa-solid fa-bars text-xl"></i>
+                <span class="px-[5px] text-[18px]">Kataloq</span>
+              </div>
+
+              <div
+                id="katalogMenu"
+                class="hidden absolute left-0 mt-2 w-64 bg-white rounded-lg shadow-lg border z-50"
+              >
+                <a href="about.htm" class="block px-4 py-3 hover:bg-gray-100"
+                  >Haqqimizda</a
+                >
+                <a href="#" class="block px-4 py-3 hover:bg-gray-100">Servisler</a>
+                <a href="#" class="block px-4 py-3 hover:bg-gray-100">Bloglar</a>
+                <a href="feedback.htm" class="block px-4 py-3 hover:bg-gray-100">Fikrini yaz</a>
+              </div>
             </div>
 
             <div class="flex-1">
@@ -85,10 +100,36 @@
         </div>
       </nav>
     </header>
+    <div id="overlay" class="hidden fixed inset-0 bg-black/40 z-40"></div>
+    <div
+      id="drawer"
+      class="fixed top-0 left-0 h-full w-[280px] bg-white z-50 transform -translate-x-full duration-300"
+    >
+      <div class="p-4 border-b flex items-center justify-between">
+        <p class="font-bold text-lg">Menu</p>
+        <button id="closeBtn" class="text-2xl leading-none">&times;</button>
+      </div>
+
+      <div class="p-4 space-y-2">
+        <a href="about.htm" class="block px-3 py-3 rounded hover:bg-gray-100"
+          >Haqqımızda</a
+        >
+        <a href="#" class="block px-3 py-3 rounded hover:bg-gray-100"
+          >Servislər</a
+        >
+        <a href="#" class="block px-3 py-3 rounded hover:bg-gray-100"
+          >Bloglar</a
+        >
+        <a href="feedback.htm" class="block px-3 py-3 rounded hover:bg-gray-100"
+          >Fikir bildir</a
+        >
+      </div>
+    </div>
+
     <div
       id="container"
       class="pt-[60px] lg:pt-[110px] my-5 flex items-center justify-center gap-5 flex-wrap max-w-[1200px] m-auto"
     ></div>
-    <script src="script.js"></script>
+    <script src="src/js/script.js"></script>
   </body>
 </html>
